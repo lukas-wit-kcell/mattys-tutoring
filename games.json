@@ -1,0 +1,5 @@
+[
+ {"id":"snake","title":"Snake","category":"Arcade","icon":"🐍","iframe":"games/snake.html"},
+ {"id":"pong","title":"Pong","category":"Sports","icon":"🏓","iframe":"games/pong.html"},
+ {"id":"clicker","title":"Target Rush","category":"Skill","icon":"🎯","iframe":"games/target.html"}
+]
